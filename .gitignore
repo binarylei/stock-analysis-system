@@ -1,0 +1,19 @@
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+# Mac
+.DS_Store
+
+# AI
+.trash/
+.obsidian/
+
+# Maven
+log/
+target/
+
+src_code
+
